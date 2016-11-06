@@ -13,12 +13,20 @@ These files contain all the code that makes up you game. The key concept is that
 
 Think of states in your game as being like chapters in a book. Each one having a specific designated task. Some common examples of states include:
 • A preloader
+
 • A main menu
+
 • A level selection screen
+
 • An intro sequence or story screen • A game level
+
 • The game over sequence
+
 • A high score screen
-• An in-game weapon or items shop • A Boss Fight
+
+• An in-game weapon or items shop 
+
+• A Boss Fight
 
 The list goes on (Interphase 5).
 
@@ -33,17 +41,7 @@ Main.js creates the game, add your states to the State Manager and in ,line 9, m
 
 Thats look like this 
 
-``
-        TopDownGame.Game = function () {};
-        TopDownGame.Game.prototype = {
-            create: function () {
-                //code
-            }
- 
-            , update: function () {
-                //code
+![state example](https://github.com/PluresHiemes/Game_template/blob/master/Screen%20Shot%202016-11-06%20at%2012.54.08%20PM.png)
 
-            }
-        };``
 
 This is an example of a state. The first line create a function called Game and the following provides the methods inside the function.
