@@ -34,16 +34,16 @@ Main.js creates the game, add your states to the State Manager and in ,line 9, m
 Thats look like this 
 
 ``
-    TopDownGame.Game = function () {};
-    TopDownGame.Game.prototype = {
-        create: function () {
-            //code
-        }
+        TopDownGame.Game = function () {};
+        TopDownGame.Game.prototype = {
+            create: function () {
+                //code
+            }
  
-        , update: function () {
-            //code
+            , update: function () {
+                //code
 
-        }
-    };``
+            }
+        };``
 
 This is an example of a state. The first line create a function called Game and the following provides the methods inside the function.
