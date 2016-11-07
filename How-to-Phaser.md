@@ -66,6 +66,7 @@ is required to for give our class Preload some methods. Think of these methods a
 In this class, we have 2 methods.
 
 preload and create. These two are predefined methods that the Phaser Framework will look for on its own but you can easily create your own methods that preform a specific task. For example if you wanted a method inside the Preload Class that added 1+1 you could write it using the following method format.
+     
      // adder is the name of the method. 
      adder: function(){
         this. addResult = 1+1;
