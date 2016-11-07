@@ -1,0 +1,67 @@
+# Phaser code
+
+After doing spending sometime doing exercises in code academy, you should be familiar with some javascript syntax.
+
+For example in javascript a variable is made like:
+    
+    var x = "this is a variable with a string value ";
+
+While you can still do this is Phaser, you will more commonly see the following format:
+
+    this.meh = "something";
+
+Both formats do the same thing. so if you see something like 
+
+    this.player = this.game.add.sprite(1,1,'sprite image);
+
+this means that you've created a a variable called player and given it a sprite to represent.
+
+The most important thing to understand are states.   
+
+
+## States 
+
+Think of states in your game as being like chapters in a book. Each one having a specific designated task. Some common examples of states include:
+• A preloader
+
+• A main menu
+
+• A level selection screen
+
+• An intro sequence or story screen • A game level
+
+• The game over sequence
+
+• A high score screen
+
+• An in-game weapon or items shop 
+
+• A Boss Fight
+
+An so on. You don not need to break up your game into such small pieces, however it can help you manage and divide the up the work. In the case of the code I have provided for you, have 4 states: Main, Boot, Preload, and Game. 
+
+It's important to keep in mind that you can **only have one state active at a time**. So you can be in the Main Menu and the Game same time.
+
+### State terminology.
+
+lets take a look at our preload state and break it down. 
+
+![state example](https://github.com/PluresHiemes/Game_template/blob/master/TiledStateExample.png)
+
+
+In this example, TopDownGame is our game **object**
+A formal definition of an **object**:An object is a collection of properties, and a property is an association between a name (or key) and a value. A property's value can be a function, in which case the property is known as a method.
+
+Line 1 of the code shows the creation of an **Object Class**, a property of the Object known as TopDownGame. 
+
+Every State that we create is a property of our game object, so in this example TopDownGame.Preload is an **Object Class**. 
+
+Line 3
+
+     TopDownGame.Preload.prototype = {
+
+is required to for give our class Preload some methods. Think of these methods as functions that belong to the object class Preload.
+
+In this class, we have 2 methods.
+
+preload and create. 
