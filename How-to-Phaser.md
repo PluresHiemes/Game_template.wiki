@@ -73,3 +73,7 @@ preload and create. These two are predefined methods that the Phaser Framework w
      }
 
 This method doesn't really do anything important, but you must use the follow format to create any other method in an object class.
+
+#Creating a state. 
+
+Let say I want to create a new state called BossBattle
