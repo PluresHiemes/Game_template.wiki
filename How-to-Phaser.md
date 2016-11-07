@@ -14,7 +14,7 @@ Both formats do the same thing. so if you see something like
 
     this.player = this.game.add.sprite(1,1,'sprite image);
 
-this means that you've created a a variable called player and given it a sprite to represent.
+this means that you've created a a variable called __player__ that represents a __sprite value__.
 
 The most important thing to understand are states.   
 
@@ -22,6 +22,7 @@ The most important thing to understand are states.
 ## States 
 
 Think of states in your game as being like chapters in a book. Each one having a specific designated task. Some common examples of states include:
+
 • A preloader
 
 • A main menu
@@ -64,4 +65,10 @@ is required to for give our class Preload some methods. Think of these methods a
 
 In this class, we have 2 methods.
 
-preload and create. 
+preload and create. These two are predefined methods that the Phaser Framework will look for on its own but you can easily create your own methods that preform a specific task. For example if you wanted a method inside the Preload Class that added 1+1 you could write it using the following method format.
+     // adder is the name of the method. 
+     adder: function(){
+        this. addResult = 1+1;
+     }
+
+This method doesn't really do anything important, but you must use the follow format to create any other method in an object class.
