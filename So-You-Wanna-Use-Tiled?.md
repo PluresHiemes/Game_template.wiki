@@ -1,6 +1,6 @@
 # What is Tiled?
 
-Tiled is a free 2D level editor that makes helps your develop content for your game. If you want your game to have multiple levels,this tool  makes the design process a lot easier. Of course, like any other tool, you must first learn how to use it before you can efficiently create stuff using it. This page aims to provide the basic outline of how to use the Tiled map editor. 
+Tiled is a free 2D level editor that helps you develop content for your game. If you want your game to have multiple levels,this tool makes the design process a lot easier. Of course, like any other tool, you must first learn how to use it before you can efficiently create stuff using it. This page aims to provide the basic outline of how to use the Tiled map editor. 
 
 ## Opening Tiled.
 
