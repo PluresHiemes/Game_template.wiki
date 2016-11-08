@@ -77,3 +77,47 @@ This method doesn't really do anything important, but you must use the follow fo
 #Creating a state. 
 
 Let say I want to create a new state called BossBattle
+
+First we need to create the class
+
+    TopDownaGame.BossBattle = function() {}
+
+Then we initialize the prototype as follows:
+
+    TopDownGame.BossBattle.prototype = {
+
+after this line we can begin to define the methods that this class will use. lets give it a create and update method.
+
+     TopDownGame.BossBattle.prototype = {
+         
+         create: function() {
+             // Do create stuff
+         }
+         // we use a comma to separate the methods from one another
+         ,update: function () {
+             // Do update stuff
+         } 
+
+     }; // last semi-colon lets phaser know there are no more methods to add
+
+
+The final look of this  new state would be: 
+
+
+     TopDownaGame.BossBattle = function() {}
+      TopDownGame.BossBattle.prototype = {
+         
+         create: function() {
+             // Do create stuff
+         }
+         // we use a comma to separate the methods from one another
+         ,update: function () {
+             // Do update stuff
+         } 
+
+     }; // last semi-colon lets phaser know there are no more methods to add
+
+
+Know you should have an idea of how to create a state, and in general a whole new class ( this will come in handy when creating enemies or projectiles for your game, but thats for a later time).
+
+
