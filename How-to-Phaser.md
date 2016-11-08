@@ -63,9 +63,7 @@ Line 3
 
 is required to for give our class Preload some methods. Think of these methods as functions that belong to the object class Preload.
 
-In this class, we have 2 methods.
-
-preload and create. These two are predefined methods that the Phaser Framework will look for on its own but you can easily create your own methods that preform a specific task. For example if you wanted a method inside the Preload Class that added 1+1 you could write it using the following method format.
+In this class, we have 2 methods.preload and create. These two are predefined methods that the Phaser Framework will look for on its own but you can easily create your own methods that preform a specific task. For example if you wanted a method inside the Preload Class that added 1+1 you could write it using the following method format.
      
      // adder is the name of the method. 
      adder: function(){
@@ -119,5 +117,49 @@ The final look of this  new state would be:
 
 
 Know you should have an idea of how to create a state, and in general a whole new class ( this will come in handy when creating enemies or projectiles for your game, but thats for a later time).
+
+
+# Phaser Shortcuts
+
+
+To load an image:
+     
+     // (ID of image, name of file in folder');
+     this.game.load.image('logo', 'missionbit.png');
+
+
+To load a Tile map:
+
+     // ( 'ID of map' , 'name of json file', null, Type of tile map phaser is loading);
+     this.load.tilemap('map', 'assets/tilemaps/testmap.json', null, Phaser.Tilemap.TILED_JSON);
+
+
+get background image. First load the image, then use in the create method of your state:
+    
+      // (position x, position y, width, height, Image ID);
+      this.game.add.tileSprite(0, 0, 1000, 600, 'background');
+
+
+Add some user input;
+
+     //create a variable
+     this.left;
+    // give it the phaser input function 
+    this.leftKey = this.game.input.keyboard.addKey(Phaser.Keyboard.LEFT);
+
+
+# Phaser Resources:
+
+You can do a lot with Phaser. If you don't know how to do something. GOOGLE it! searching for the answer to things you don't know how to do is part of the learning process. Every programer does it and its a useful skill to have
+
+This wiki should serve as a basic rundown of how do some stuff in phaser, but there is more out there.
+
+Here is a link to the Phaser example. They give you good a show you how do to some stuff. Just got to be willing to read the code.
+
+[phaser examples page](http://phaser.io/examples)
+
+Also read the book I sent you.
+
+
 
 
