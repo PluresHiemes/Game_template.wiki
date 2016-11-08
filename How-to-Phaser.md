@@ -1,6 +1,6 @@
 # Phaser code
 
-After doing spending sometime doing exercises in code academy, you should be familiar with some javascript syntax.
+After spending sometime doing exercises in code academy, you should be familiar with some javascript syntax.
 
 For example in javascript a variable is made like:
     
