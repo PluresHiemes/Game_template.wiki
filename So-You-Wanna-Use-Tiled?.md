@@ -139,9 +139,12 @@ Use this same format to add additional layers or other maps to your game.
 # Art resources
 
 Here are some place you can find art for your game.
+
 [http://opengameart.org/](open Game art)
+
 [Kenney.nl](http://kenney.nl/assets)
  
 Create your own
+
 [Piskel](http://www.piskelapp.com/)
  
