@@ -20,7 +20,7 @@ For example, if  your game name is TopDownGame the line of good will look like:
 
 # Step 4
 
-Refer to my state creation page in the page called "how to phaser" 
+Refer to my state creation page in the page called "how to phaser". Your MainMenu State should only have a **create** and an **update** method. all the images you will use should be loaded in your Preload.js file.
 
 
 
