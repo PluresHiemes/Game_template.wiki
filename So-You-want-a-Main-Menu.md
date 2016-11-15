@@ -14,11 +14,13 @@ Add a line like this to  Main.js
 
     'YourGameName'.game.state.add('MainMenu', 'YourGameName'.MainMenu);
 
-For example, if  your game name is TopDownGame the line of good will look like:
+For example, if your game name is TopDownGame the line of good will look like:
 
     TopDownGame.game.state.add('MainMenu', TopDownGame.MainMenu);
 
-# Step 4
+# Step 4: making the main menu
+
+As is your code stands inside 
 
 Refer to my state creation page in the page called "how to phaser". Your MainMenu State should only have a **create** and an **update** method. all the images you will use should be loaded in your Preload.js file.
 
